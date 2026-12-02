@@ -1,0 +1,10 @@
+# Dados pessoais e segredos
+cv.md
+.env
+*.local.yaml
+
+# Não fazem parte da imagem
+.git
+node_modules
+dist
+test

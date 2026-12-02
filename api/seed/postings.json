@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Pessoa Desenvolvedora Backend Pleno (Node.js)",
+    "company": "Capivara Pagamentos",
+    "location": "São Paulo, SP",
+    "remote": true,
+    "url": "https://example.com/vagas/1",
+    "source": "seed"
+  },
+  {
+    "id": 2,
+    "title": "Pessoa Engenheira de Plataforma (Kubernetes)",
+    "company": "Nuvem de Papel",
+    "location": "Brasil",
+    "remote": true,
+    "url": "https://example.com/vagas/2",
+    "source": "seed"
+  },
+  {
+    "id": 3,
+    "title": "Pessoa Desenvolvedora Full Stack Sênior",
+    "company": "Mercadinho Digital",
+    "location": "Belo Horizonte, MG",
+    "remote": false,
+    "url": "https://example.com/vagas/3",
+    "source": "seed"
+  },
+  {
+    "id": 4,
+    "title": "Pessoa Analista DevOps Júnior",
+    "company": "Trem Bão Logística",
+    "location": "Uberlândia, MG",
+    "remote": false,
+    "url": "https://example.com/vagas/4",
+    "source": "seed"
+  },
+  {
+    "id": 5,
+    "title": "Site Reliability Engineer",
+    "company": "Farol Observabilidade",
+    "location": "América Latina",
+    "remote": true,
+    "url": "https://example.com/vagas/5",
+    "source": "seed"
+  },
+  {
+    "id": 6,
+    "title": "Pessoa Engenheira de Dados Pleno",
+    "company": "Jabuticaba Analytics",
+    "location": "Recife, PE",
+    "remote": true,
+    "url": "https://example.com/vagas/6",
+    "source": "seed"
+  }
+]

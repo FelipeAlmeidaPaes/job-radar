@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api
+  labels:
+    app: api # etiqueta do próprio Deployment, para você filtrar com -l app=api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: api # quais pods contam como meus (imutável depois de criado)
+  template: # daqui para baixo é o modelo do pod
+    metadata:
+      labels:
+        app: api # etiqueta que cada pod recebe; precisa bater com o selector
+    spec:
+      containers:
+        - name: job-radar-api
+          image: job-radar-api:0.1.1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 3000
+          env:
+            - name: APP_VERSION
+              value: "0.1.1"
